@@ -1,0 +1,15 @@
+{
+  "name": "frankc-writing-components",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "esbuild writing-summaries.js --bundle --minify --format=esm --target=es2022 --legal-comments=linked --outfile=../js/writing-summaries.min.js"
+  },
+  "dependencies": {
+    "@ui-sdk/core": "0.1.0-beta.17",
+    "@ui-sdk/web": "0.1.0-beta.17"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.1"
+  }
+}

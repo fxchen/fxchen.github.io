@@ -2,6 +2,8 @@
 layout: page
 title: Writing
 show-avatar : true
+css:
+  - "/css/writing-summaries.css"
 ---
 
 <p class="index-lede">Essays by Frank Chen, co-founder and CTO of Balto Energy, on AI agents, knowledge systems, developer infrastructure, and behavior design—what actually ships vs. what demos well.</p>
@@ -13,6 +15,11 @@ show-avatar : true
   would not survive a few hundred posts.
 {%- endcomment -%}
 {%- assign artifact_variants = "graph,diagram,terminal" | split: "," -%}
+
+<ui-toggle data-summary-toggle hidden>
+  <button class="writing-summary-toggle" type="button">Show more summaries</button>
+</ui-toggle>
+<script type="module" src="{{ '/js/writing-summaries.min.js' | relative_url }}"></script>
 
 {% if paginator.page == 1 %}
 <div class="index-grid-featured">
@@ -47,6 +54,7 @@ show-avatar : true
         <div class="index-card-art" aria-hidden="true"><svg viewBox="0 0 48 48"><use href="#artifact-{{ variant }}"></use></svg></div>
         {% include eyebrow.html post=post %}
         <h3 class="index-card-title"><a href="{{ post.url | prepend: site.baseurl }}">{{ post.title }}</a></h3>
+        {% if post.subtitle %}<p class="index-card-dek" data-writing-summary hidden>{{ post.subtitle }}</p>{% endif %}
         <p class="index-card-meta">
           <span>{{ post.date | date: "%B %-d, %Y" }}</span>
           <span aria-hidden="true">&middot;</span>

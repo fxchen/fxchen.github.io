@@ -47,3 +47,7 @@ tags: # [tag1, tag2, tag3]
 # social-share: # If you don't want to show buttons to share a blog post on social media, use social-share: false (this feature is turned on by default).
 ---
 ```
+
+## Writing archive UI
+
+See [_ui-sdk/README.md](_ui-sdk/README.md) for the UI SDK source, build, and upgrade steps.

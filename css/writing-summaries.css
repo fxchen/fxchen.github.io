@@ -1,0 +1,27 @@
+[data-summary-toggle]:not([hidden]) {
+  display: block;
+  margin-bottom: var(--space-4);
+}
+
+[data-summary-toggle][hidden],
+[data-writing-summary][hidden] {
+  display: none;
+}
+
+.writing-summary-toggle {
+  background: transparent;
+  border: 1px solid var(--rule-strong);
+  color: var(--ink);
+  min-height: 44px;
+  padding: 0 var(--space-3);
+}
+
+.writing-summary-toggle[aria-pressed="true"] {
+  border-color: var(--acid-green-dark);
+  color: var(--acid-green-dark);
+}
+
+.writing-summary-toggle:focus-visible {
+  outline: 2px solid var(--focus-ring-light);
+  outline-offset: 3px;
+}
