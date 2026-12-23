@@ -3,7 +3,7 @@ layout: post
 title: How to Design for Habit
 subtitle: The Secret to Making Great Products
 permalink: how-to-design-for-habits
-image: https://raw.githubusercontent.com/fxchen/frankc/master/2014%20July/spiral.jpg
+image: /img-posts/how-to-design-for-habits-spiral.jpg
 modified-date: Sep 16, 2018
 ---
 
@@ -17,7 +17,7 @@ Designing products that people use is a process. Ideally, this process starts as
 
 Any new product trying to solve a person’s existing problem is in a tough position. This person regularly encounters a problem, has noticed it, and does not go out of their way to solve it. This problem has been part of their routine. Part of your solution must make this new behavior intuitive. Your product <em>must</em> fit into what an individual does regularly.
 
-<img src="https://raw.githubusercontent.com/fxchen/frankc/master/2014%20July/spiral.jpg" alt="Penrose stairs are impossible stairs, they descend or ascend to form a continuous loop. This photograph (not Penrose stairs) is beautiful yet disorienting. People probably take these!" />
+<img src="/img-posts/how-to-design-for-habits-spiral.jpg" alt="Penrose stairs are impossible stairs, they descend or ascend to form a continuous loop. This photograph (not Penrose stairs) is beautiful yet disorienting. People probably take these!" />
 
 <em>Penrose stairs are impossible stairs, they descend or ascend to form a continuous loop. This photograph (not Penrose stairs) is beautiful yet disorienting. People probably take these!</em>
 
@@ -40,7 +40,7 @@ The best software software should delight in only making small suprises— surpr
 
 A few years ago, Evernote released a usage graph they called the smile graph:
 
-<img src="https://raw.githubusercontent.com/fxchen/frankc/master/2014%20July/evernote-smile-graph.png" alt="Evernote Smile Graph" />
+<img src="/img-posts/how-to-design-for-habits-evernote-smile-graph.png" alt="Evernote Smile Graph" />
 
 In this graph, during the first year of install, the number of users that use Evernote on a monthly basis drops off from over 40% to 20% . Then over the course of the next two years, the percentage of individuals that use this tool increases. Many software products have a graph that is strictly decreasing. Evernote’s monthly user graph is different— over the course of the tool’s lifetime, the number of people actually increases over time. Interpretation: people start to recognize how useful Evernote. Bob may start using the tool even though they did not use the tool at first.
 

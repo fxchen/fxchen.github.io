@@ -3,7 +3,7 @@ layout: post
 title: The Ultimate Beginners Guide To Web Development
 subtitle: Lessons from the Web Lead of an Amazon Web Service
 permalink: beginners-guide-web-dev
-image: https://github.com/fxchen/frankc/raw/master/2014%20October/selfie.jpg
+image: /img-posts/beginners-guide-web-dev-selfie.jpg
 modified-date: Sep 16, 2018
 ---
 
@@ -25,7 +25,7 @@ These lessons are pulled from how I have learned. At the end of this guide, you�
 <em>Anthony Robbins</em></blockquote>
 Web development is centered around communities of developers sharing and collaborating together to build software. You’ll see links to <a href="https://github.com/about">Github</a>, the world’s leading open community to share code with “friends, colleagues, classmates, and complete strangers.”
 
-<img src="https://github.com/fxchen/frankc/raw/master/2014%20October/new-repos.png" alt="" />
+<img src="/img-posts/beginners-guide-web-dev-new-repos.png" alt="" />
 <em>Graph of github.com repositories. Image credit <a href="http://j.mp/Z7SoyA">RedMonk</a></em>
 
 In the remainder of this guide, you’ll learn how you can grow from a beginniner to an expert in web development. This is by no means a comprehensive list of resources. Constraints are powerful in forcing maximum results with minimal investment. This guide lists resources useful for results. This guides teaches an approach on learning and exploring that <strong>you</strong>, <strong>web developer</strong>, will be able to use for what you’re trying to do.
@@ -33,7 +33,7 @@ In the remainder of this guide, you’ll learn how you can grow from a beginnine
 I want to emphasize action:
 <ul>
   <li>If you have an interest in web development, you should <strong>block two hours</strong> for <a href="#the-basics">The Basics</a> section and return to reading this guide at that time. For beginners, it’s important to have the right expectations. At the end of these hours, you should have a basic understanding of web development and a web presence.</li>
-  <li>Else, if you’re looking to learn web development as a hobby or as a career, you may want to print this document (<a href="https://github.com/fxchen/frankc/raw/master/2014%20October/learning-frontend-software.pdf">pdf</a>) and bookmark it for easy reference. The most important part of <strong>learning a craft</strong> is building a consistent habit, for more on structuring <a href="/personal-operating-system">habits</a>, see [<a href="#frontend-notes">2</a>]. At the end of this reading, you will have a baseline for qualified resources on how to start. This prevents the choice analysis paralysis (when too many choices makes the choice difficult).</li>
+  <li>Else, if you’re looking to learn web development as a hobby or as a career, you may want to print this document (<a href="/assets/learning-frontend-software.pdf">pdf</a>) and bookmark it for easy reference. The most important part of <strong>learning a craft</strong> is building a consistent habit, for more on structuring <a href="/personal-operating-system">habits</a>, see [<a href="#frontend-notes">2</a>]. At the end of this reading, you will have a baseline for qualified resources on how to start. This prevents the choice analysis paralysis (when too many choices makes the choice difficult).</li>
 </ul>
 The following sections are ordered by increasing difficulty.
 <h2 id="the-basics">The Basics</h2>
@@ -109,7 +109,7 @@ The console allows you to interact with HTML and Javascript interactively. This 
 </ul>
 Read these guides for a basic understanding of the console. You’ll return to the console often as you continue to develop. If you master the basics of inspecting HTML and debugging Javascript, you’ll reap progressively larger benefits as you continue to learn. Especially as you develop more complex applications, you will have huge dividends in time savings if you master the console.
 
-<img src="https://github.com/fxchen/frankc/raw/master/2014%20October/quicksilver.jpg" alt="" />
+<img src="/img-posts/beginners-guide-web-dev-quicksilver.jpg" alt="" />
 
 <em>Knowing how to use the debugger is like having Quicksilver’s superpower from X-Men. You can stop Javascript execution, change variables, manipulate HTML, and much more. Image credit <a href="http://www.inentertainment.co.uk/">EW</a></em>
 <h4 id="structure-your-learning">Structure your learning</h4>
@@ -133,8 +133,8 @@ Courses:
 </thead>
 <tbody>
 <tr>
-<td><img src="https://github.com/fxchen/frankc/raw/master/2014%20October/junior.png" alt="" /></td>
-<td><img src="https://github.com/fxchen/frankc/raw/master/2014%20October/senior.png" alt="" /></td>
+<td><img src="/img-posts/beginners-guide-web-dev-junior.png" alt="" /></td>
+<td><img src="/img-posts/beginners-guide-web-dev-senior.png" alt="" /></td>
 </tr>
 </tbody>
 </table>
@@ -202,7 +202,7 @@ The easiest pitfall of development is not testing. At the highest levels, testin
 
 <em>Build something and stretch your skills</em>. You can choose the tools in what you build every day in your practice. Github has a variety of codebaes for you to play with that are a “<a href="http://git-scm.com/book/en/Getting-Started-Git-Basics">checkout</a>” away. Even if you never end up releasing or integrating someone else’s project into your development projects, you have the opportunity to play with something cool.
 
-<img src="https://github.com/fxchen/frankc/raw/master/2014%20October/selfie.jpg" alt="" height="500px" />
+<img src="/img-posts/beginners-guide-web-dev-selfie.jpg" alt="" height="500px" />
 
 <strong>I’m smiling because I hope you’ll send me feedback!</strong> Let me know what worked or didn’t work for you!
 

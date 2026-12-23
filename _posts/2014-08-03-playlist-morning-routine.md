@@ -3,7 +3,7 @@ layout: post
 title: Playlist Your Morning Routine
 subtitle: Beat Complexity like a Boss
 permalink: playlist-morning-routine
-image: https://raw.githubusercontent.com/fxchen/frankc/master/2014%20July/morning.jpg
+image: /img-posts/playlist-morning-routine-morning.jpg
 modified-date: Sep 16, 2018
 ---
 Some mornings start off awesome, and the day stays awesome. Other mornings start slow and create slowness throughout the day. <strong>These slow days suck.</strong>
@@ -14,7 +14,7 @@ What’s the difference between the two?
 <em>Marcus Aurelius</em></blockquote>
 Your morning routine shapes the arc of the remainder of the morning and potentially the day. By defining a <strong>crisp</strong> morning routine, you can <strong>maximize your day</strong> in whatever it is you’re trying to accomplish.
 
-<img title="Dawn Geometry" src="https://raw.githubusercontent.com/fxchen/frankc/master/2014%20July/morning.jpg" alt="Dawn Geometry" />
+<img title="Dawn Geometry" src="/img-posts/playlist-morning-routine-morning.jpg" alt="Dawn Geometry" />
 
 We are all works in progress. This article is about how you can shape your morning routine.
 <h2 id="whyyoushouldminimizedecisionsinthemorning">Why You Should Minimize Decisions in the Morning</h2>
@@ -29,7 +29,7 @@ I call a set of routines a <strong>playlist</strong>. In music, playlists allow 
 
 A morning routine can be thought of as a playlist of behaviors. There is an optimal progression, and iterating upon the order is best done through testing. The progression of the playlist leads me towards a productive day. The playlist allows me to minimize decisions in the morning and maximize my ability to do things later in the day.
 <h2 id="theplaylist">The Playlist</h2>
-<img title="My morning ritual" src="https://github.com/fxchen/frankc/raw/master/2014%20July/morning-routine.jpg" alt="My morning ritual" />
+<img title="My morning ritual" src="/img-posts/playlist-morning-routine-morning-routine.jpg" alt="My morning ritual" />
 
 <em>Writing out my morning ritual</em>
 

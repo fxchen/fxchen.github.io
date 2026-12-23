@@ -3,7 +3,7 @@ layout: post
 title: Writing Workflow
 subtitle: Building a System that Lasts
 permalink: writing-workflow
-image: https://raw.githubusercontent.com/fxchen/frankc/master/2014%20August/screenshot.png
+image: /img-posts/writing-workflow-screenshot.png
 modified-date: Sep 16, 2018
 ---
 <h1 id="writingworkflow:buildingasystemthatlasts"></h1>
@@ -17,7 +17,7 @@ In recent months, I have been writing consistently about 6–8 hours a week, mos
 
 Learning a new skill is hard and uncomfortable. This article is documentation on what’s worked recently and follow-up experiments I’m going to conduct on learning how to write better and more consistently.
 <h2 id="tools">Tools</h2>
-<img src="https://raw.githubusercontent.com/fxchen/frankc/master/2014%20August/screenshot.png" alt="" />
+<img src="/img-posts/writing-workflow-screenshot.png" alt="" />
 
 <em>Screenshot of my writing environment with Marked / Sublime Text</em>
 <ul>
@@ -33,7 +33,7 @@ Learning a new skill is hard and uncomfortable. This article is documentation on
   <li><strong>Editing</strong> I’ll spend another 2 hours to revise the idea for my reader. The initial draft is typically framed for what I find interesting. I frame this writing session for what is interesting for another person.</li>
   <li><strong>Review</strong> I’ll send this out to a few friends for review. Also, I’ll make two fiverr requests for feedback. Fiverr is a service where small tasks (e.g. editing a blog post) can be done for five dollars. Within a few days (as the fiverr requests return), I will integrate the feedback from a fiverr editor.</li>
 </ol>
-<img src="https://raw.githubusercontent.com/fxchen/frankc/master/2014%20August/gitflow-2x.jpg" alt="" />
+<img src="/img-posts/writing-workflow-gitflow-2x.jpg" alt="" />
 
 <em>Initial sketch of my git workflow for publishing</em>
 
