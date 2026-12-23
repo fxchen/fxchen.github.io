@@ -11,7 +11,7 @@ Notice how many the apps on your phone don’t get used.
 
 80% of the apps on your phone get used less than once per week
 
-<img src="https://github.com/fxchen/frankc/raw/master/2014%20November/aint-nobody.gif" alt="Ain't Nobody Got Time for That" />
+<img src="/img-posts/behavioral-antipatterns-product-design-aint-nobody.gif" alt="Ain't Nobody Got Time for That" />
 
 This is why I absolutely <strong>love it</strong> when I can delete phone apps. Minimizing the amount of apps I have on the iOS home screen is like <a href="/playlist-morning-routine">minimizing decisions</a> in the morning. The less I see (even a minuscule extra icon or notification) the faster my attention can go back to using my phone.
 
@@ -21,13 +21,13 @@ When I go on an app deleting spree, it comes in one of two forms:
 
 2) I have some pressing need for a product and am deciding which one is best. This happens about once every few months. I’ll realize I have wanted to fulfill some need and install many similar apps to find the very best one. Recently, I downloaded 10 different calendar and todo list apps. I enabled notifications for all of them. Each app was on the secondary screen of my phone. In one week, I went back and deleted all the apps that don’t work for my use case. I test apps similarly to how I test <a href="/beginners-guide-web-dev">learning courses</a>: I’ll take many potential solutions and time-box a test for each one until I find the one that works for me.
 
-<a href="https://github.com/fxchen/frankc/raw/master/2014%20November/homescreen.png"><img src="https://github.com/fxchen/frankc/raw/master/2014%20November/homescreen.png" alt="My Current Home Screen" height="400px" /></a>
+<a href="/img-posts/behavioral-antipatterns-product-design-homescreen.png"><img src="/img-posts/behavioral-antipatterns-product-design-homescreen.png" alt="My Current Home Screen" height="400px" /></a>
 
 <em>The app that survived the great calendar purge was <a href="http://timeful.com">timeful</a>, which I highly recommend. More on the current home screen [<a href="#application-churn-notes">1</a>].</em>
 <h2 id="patterns-for-application-churn">Patterns for Application Churn</h2>
 Many people in the corporate world have used a product called Microsoft Sharepoint. For those who haven’t used it, it’s Microsoft’s web-based tool to share and receive documents, securely. In each workplace where we used it, Sharepoint was more of a hindrance to receive files than a welcome solution.
 
-<a href="https://github.com/fxchen/frankc/raw/master/2014%20November/faxes-sharepoint.png"><img src="https://github.com/fxchen/frankc/raw/master/2014%20November/faxes-sharepoint.png" alt="Faxes with Sharepoint" height="400px" /></a>
+<a href="/img-posts/behavioral-antipatterns-product-design-faxes-sharepoint.png"><img src="/img-posts/behavioral-antipatterns-product-design-faxes-sharepoint.png" alt="Faxes with Sharepoint" height="400px" /></a>
 
 <em>Sharepoint presented Windows Explorer in the browser. This screenshot has a fax import for Sharepoint. Image credit <a href="http://www.blog.visendo.com/post/2010/08/27/Visendo-Fax-Server-and-SharePoint-2010-How-to-ScreenShots.aspx">Visendo</a></em>
 
@@ -39,7 +39,7 @@ Many people in the corporate world have used a product called Microsoft Sharepoi
 </ul>
 Companies today have options to share and reeive files: Box, Dropbox, Amazon Zocalo, Google Drive, Apple’s iCloud Sync. I’m checking out Sharepoint 2013 as part of Office 365 (<a href="https://products.office.com/en-us/sharepoint/sharepoint-2013-overview-collaboration-software-features">ref</a>), it appears to be better integrated with the file system itself, much like the competitive offerings.
 
-<a href="https://github.com/fxchen/frankc/raw/master/2014%20November/dropbox.png"><img src="https://github.com/fxchen/frankc/raw/master/2014%20November/dropbox.png" alt="Faxes with Sharepoint" height="300px" /></a>
+<a href="/img-posts/behavioral-antipatterns-product-design-dropbox.png"><img src="/img-posts/behavioral-antipatterns-product-design-dropbox.png" alt="Faxes with Sharepoint" height="300px" /></a>
 
 Dropbox is a popular consumer solution to sync files between computers. The interface fits what I already see throughout my computer. It looks just like a folder. Only it syncs between each of my computers. I can put the Dropbox folder anywhere on my computer, and I can put whatever I want in it. This application presents a simple interface to the complex problem of sharing my own files between all of my computers. They helped people do what they were <a href="/how-to-design-for-habits">already doing as part of their workflow</a>
 <h2 id="the-damn-easy-principle">The Damn Easy Principle</h2>
